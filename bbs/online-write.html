@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="imagetoolbar" content="no" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>온라인 상담 글쓰기 | 탄생의 신비관</title>
+    <link rel="stylesheet" href="../theme/basic/css/default.css" />
+    <link rel="stylesheet" href="../js/font-awesome/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="../skin/board/advice/style.css" />
+
+    <link rel="stylesheet" href="../theme/basic/css/base.css" />
+    <link rel="stylesheet" href="../theme/basic/css/style.css" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="탄생의 신비관" />
+
+    <script src="../js/jquery-1.12.4.min.js"></script>
+
+    <meta http-equiv="Content-Security-Policy" content="form-action 'none'" />
+    <link rel="icon" type="image/png" href="../theme/basic/img/main/fot_logo.png" />
+
+    <script src="../include/load.js"></script>
+    <script src="../theme/basic/js/main.js" defer=""></script>
+    <script src="../js/subnav.js" defer=""></script>
+    <script src="../js/static-site.js" defer=""></script>
+  </head>
+  <body>
+    <script src="../include/header.js"></script>
+
+    <hr />
+
+    <div id="wrapper">
+      <div class="sVisual visual03">
+        <div>
+          <h1 class="page-start" id="sale-pr">상담</h1>
+          <p class="sVisual_path">상담 &gt; 온라인 상담</p>
+        </div>
+      </div>
+
+      <nav id="sidebar">
+        <div class="snb touchscroll snb03">
+          <ul>
+            <li><a href="face-write.html" class="rollover">면접 상담</a></li>
+            <li><a href="online.html" class="over">온라인 상담</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div id="container_wr">
+        <div id="container" role="main" tabindex="-1">
+          <section id="bo_w">
+            <h2 class="bo_w_title">온라인 상담 글쓰기</h2>
+
+            <div class="ad_guide">
+              <p class="ad_intro">
+                성에 관한 궁금증이나 고민을 편안하게 이야기할 수 있는 공간입니다.<br />작성하신 상담
+                내용은 담당자가 확인한 후 답변드립니다.
+              </p>
+
+              <div class="ad_rule_head">
+                <h3>이용 전 안내사항</h3>
+                <div class="ad_chk ad_chk_all">
+                  <input type="checkbox" id="ad_agree_all" />
+                  <label for="ad_agree_all">모두 확인했습니다. <b>(필독)</b></label>
+                </div>
+              </div>
+
+              <ul class="ad_rule">
+                <li>
+                  <div class="ad_chk">
+                    <input type="checkbox" id="ad_agree1" class="ad_agree" />
+                    <label for="ad_agree1"><em>01</em>서로를 존중하는 언어를 사용해 주세요.</label>
+                  </div>
+                  <p>
+                    성희롱, 성적 비하, 욕설, 비방 등 타인에게 불쾌감이나 피해를 주는 표현은 삼가
+                    주세요.
+                  </p>
+                </li>
+                <li>
+                  <div class="ad_chk">
+                    <input type="checkbox" id="ad_agree2" class="ad_agree" />
+                    <label for="ad_agree2"><em>02</em>개인정보 보호에 유의해 주세요.</label>
+                  </div>
+                  <p>
+                    본인이나 타인의 이름, 연락처, 학교 등 개인을 식별할 수 있는 정보는 작성하지
+                    마세요. 특히 성적 이미지나 영상 등 민감한 자료는 첨부하지 마세요.
+                  </p>
+                </li>
+                <li>
+                  <div class="ad_chk">
+                    <input type="checkbox" id="ad_agree3" class="ad_agree" />
+                    <label for="ad_agree3"><em>03</em>상담 목적에 맞게 이용해 주세요.</label>
+                  </div>
+                  <p>
+                    장난성 게시물, 광고, 반복적인 도배 등 상담 목적과 관계없는 게시물은 운영 기준에
+                    따라 삭제될 수 있습니다.
+                  </p>
+                </li>
+                <li>
+                  <div class="ad_chk">
+                    <input type="checkbox" id="ad_agree4" class="ad_agree" />
+                    <label for="ad_agree4"
+                      ><em>04</em>긴급한 상황은 전문기관의 도움을 요청해 주세요.</label
+                    >
+                  </div>
+                  <p>
+                    온라인 상담은 실시간으로 운영되지 않습니다. 긴급한 위험이나 즉각적인 보호가
+                    필요한 상황에서는 <strong>경찰(112)</strong>,
+                    <strong>여성긴급전화(1366)</strong> 등 관련 기관에 도움을 요청해 주세요.
+                  </p>
+                </li>
+              </ul>
+
+              <div class="ad_btn_wrap">
+                <button type="button" id="ad_open" class="ad_btn">온라인 상담 글쓰기</button>
+              </div>
+            </div>
+
+            <script>
+              function ad_agree_ok() {
+                var items = document.querySelectorAll(".ad_agree");
+                for (var i = 0; i < items.length; i++) {
+                  if (!items[i].checked) return false;
+                }
+                return true;
+              }
+
+              (function () {
+                var all = document.getElementById("ad_agree_all");
+                var open = document.getElementById("ad_open");
+                var items = document.querySelectorAll(".ad_agree");
+                if (!all || !open) return;
+
+                function ad_form_open() {
+                  var form = document.getElementById("fwrite");
+                  if (!form) return null;
+                  form.classList.add("is-open");
+                  form.style.height = "auto";
+                  form.style.overflow = "visible";
+                  form.style.visibility = "visible";
+                  try {
+                    window.dispatchEvent(new Event("resize"));
+                  } catch (e) {}
+                  return form;
+                }
+
+                all.addEventListener("change", function () {
+                  for (var i = 0; i < items.length; i++) items[i].checked = all.checked;
+                  if (all.checked) ad_form_open();
+                });
+                for (var i = 0; i < items.length; i++) {
+                  items[i].addEventListener("change", function () {
+                    all.checked = ad_agree_ok();
+                    if (all.checked) ad_form_open();
+                  });
+                }
+                open.addEventListener("click", function () {
+                  if (!ad_agree_ok()) {
+                    alert("이용 전 안내사항을 모두 확인하고 체크해 주세요.");
+                    for (var i = 0; i < items.length; i++) {
+                      if (!items[i].checked) {
+                        items[i].focus();
+                        break;
+                      }
+                    }
+                    return;
+                  }
+                  var form = ad_form_open();
+                  if (!form) return;
+                  var top =
+                    form.getBoundingClientRect().top +
+                    (window.pageYOffset || document.documentElement.scrollTop) -
+                    120;
+                  try {
+                    window.scrollTo({ top: top, behavior: "smooth" });
+                  } catch (e) {
+                    window.scrollTo(0, top);
+                  }
+                });
+              })();
+            </script>
+
+            <form
+              name="fwrite"
+              id="fwrite"
+              class="ad_form"
+              method="post"
+              enctype="multipart/form-data"
+              autocomplete="off"
+              style="width: 100%"
+              data-local-form=""
+              novalidate=""
+            >
+              <div class="bo_w_info write_div"></div>
+
+              <div class="write_div">
+                <span class="sound_only">옵션</span>
+              </div>
+
+              <div class="bo_w_tit write_div">
+                <label for="wr_subject" class="sound_only">제목<strong>필수</strong></label>
+
+                <div id="autosave_wrapper" class="write_div">
+                  <input
+                    type="text"
+                    name="wr_subject"
+                    value=""
+                    id="wr_subject"
+                    required=""
+                    class="frm_input full_input required"
+                    size="50"
+                    maxlength="255"
+                    placeholder="제목"
+                  />
+                </div>
+
+                <label for="wr_password" class="sound_only">비밀번호<strong>필수</strong></label>
+                <input
+                  type="password"
+                  name="wr_password"
+                  id="wr_password"
+                  required=""
+                  class="frm_input half_input required"
+                  placeholder="비밀번호"
+                />
+              </div>
+
+              <div class="write_div">
+                <label for="wr_content" class="sound_only">내용<strong>필수</strong></label>
+                <div class="wr_content">
+                  <span class="sound_only">웹에디터 시작</span>
+                  <textarea
+                    id="wr_content"
+                    name="wr_content"
+                    class=""
+                    maxlength="65536"
+                    style="width: 100%; height: 300px"
+                  ></textarea>
+                  <span class="sound_only">웹 에디터 끝</span>
+                </div>
+              </div>
+
+              <div class="bo_w_link write_div">
+                <label for="wr_link1"
+                  ><i class="fa fa-link" aria-hidden="true"></i
+                  ><span class="sound_only"> 링크 #1</span></label
+                >
+                <input
+                  type="text"
+                  name="wr_link1"
+                  value=""
+                  id="wr_link1"
+                  class="frm_input full_input"
+                  size="50"
+                />
+              </div>
+              <div class="bo_w_link write_div">
+                <label for="wr_link2"
+                  ><i class="fa fa-link" aria-hidden="true"></i
+                  ><span class="sound_only"> 링크 #2</span></label
+                >
+                <input
+                  type="text"
+                  name="wr_link2"
+                  value=""
+                  id="wr_link2"
+                  class="frm_input full_input"
+                  size="50"
+                />
+              </div>
+
+              <div class="bo_w_flie write_div">
+                <div class="file_wr write_div">
+                  <label for="bf_file_1" class="lb_icon"
+                    ><i class="fa fa-folder-open" aria-hidden="true"></i
+                    ><span class="sound_only"> 파일 #1</span></label
+                  >
+                  <input
+                    type="file"
+                    name="bf_file[]"
+                    id="bf_file_1"
+                    title="파일첨부 1 : 용량 1,048,576 바이트 이하만 업로드 가능"
+                    class="frm_file"
+                  />
+                </div>
+              </div>
+              <div class="bo_w_flie write_div">
+                <div class="file_wr write_div">
+                  <label for="bf_file_2" class="lb_icon"
+                    ><i class="fa fa-folder-open" aria-hidden="true"></i
+                    ><span class="sound_only"> 파일 #2</span></label
+                  >
+                  <input
+                    type="file"
+                    name="bf_file[]"
+                    id="bf_file_2"
+                    title="파일첨부 2 : 용량 1,048,576 바이트 이하만 업로드 가능"
+                    class="frm_file"
+                  />
+                </div>
+              </div>
+
+              <div class="btn_confirm write_div">
+                <a href="online.html" class="btn_cancel btn">취소</a>
+                <button type="submit" id="btn_submit" accesskey="s" class="btn_submit btn">
+                  작성완료
+                </button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <script src="../include/footer.js"></script>
+  </body>
+</html>
