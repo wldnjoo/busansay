@@ -1,0 +1,163 @@
+#bo_list,
+#bo_gall,
+.board-post {
+  scroll-margin-top: calc(var(--hd-height, 60px) + 16px);
+}
+
+.board-table td {
+  text-align: center;
+}
+
+#bo_list .board-table .board-subject {
+  text-align: left;
+}
+
+.board-subject a,
+.board-card strong,
+.board-mobile-list a > strong {
+  color: #1d1d1f;
+  font-weight: 600;
+}
+
+.board-subject a:hover,
+.board-card:hover strong,
+.board-mobile-list a:hover > strong {
+  color: var(--main-color, #1375aa);
+  text-decoration: underline;
+}
+
+.board-card {
+  display: block;
+}
+
+.board-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.board-card strong {
+  display: block;
+  margin-top: 12px;
+  font-size: 1.125em;
+}
+
+.board-card time,
+.board-mobile-list time {
+  display: block;
+  margin-top: 4px;
+  color: #666;
+}
+
+.board-mobile-list {
+  margin: 12px 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.board-mobile-list li {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.board-mobile-list a {
+  display: block;
+  padding: 14px 6px;
+}
+
+.board-mobile-list .board-card {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+
+.board-mobile-list .board-card strong {
+  margin-top: 0;
+}
+
+.board-post {
+  display: none;
+  margin: 32px 0 0;
+  padding: clamp(16px, 4vw, 32px);
+  border-top: 2px solid #1d1d1f;
+  border-bottom: 1px solid #ddd;
+}
+
+.board-post:target {
+  display: block;
+}
+
+.board-mobile-list ~ .board-post {
+  margin-inline: 10px;
+}
+
+:is(#bo_list, #bo_gall) .board-post-title {
+  width: auto;
+  height: auto;
+  margin: 0;
+  font-size: clamp(20px, 3vw, 28px);
+  line-height: 1.35;
+  overflow: visible;
+}
+
+.board-post-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 8px 0 18px;
+  color: #666;
+  font-size: 14px;
+}
+
+.board-post-body {
+  display: grid;
+  gap: 12px;
+  padding: 20px 0;
+  border-top: 1px solid #e5e5e5;
+  line-height: 1.7;
+}
+
+.board-post-body p {
+  margin: 0;
+}
+
+.board-post-image {
+  display: block;
+  max-width: min(100%, 640px);
+  height: auto;
+  border-radius: 12px;
+}
+
+.board-post-link,
+.board-post-list,
+#faq_wrap details a {
+  color: var(--main-color, #1375aa);
+  text-decoration: underline;
+}
+
+.board-post-list {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+#faq_wrap details {
+  padding: 16px;
+  line-height: 1.65;
+}
+
+#faq_wrap summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+#faq_wrap details p {
+  margin: 10px 0 0;
+}
+
+@media (max-width: 790px) {
+  #bo_list .tbl_wrap .board-table tbody td.board-column-meta {
+    display: none;
+  }
+}
