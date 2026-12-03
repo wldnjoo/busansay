@@ -1,0 +1,161 @@
+@charset "utf-8";
+#bo_list {
+  position: relative;
+  margin-bottom: 20px;
+}
+#bo_list:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_list tbody tr {
+  border-left: 2px solid transparent;
+}
+#bo_list tbody tr:hover {
+  border-left: 2px solid #253dbe;
+}
+
+#bo_btn_top {
+  margin: 10px 0;
+}
+#bo_btn_top:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_list_total {
+  float: left;
+  line-height: 34px;
+  font-size: 0.92em;
+  color: #4e546f;
+}
+div#bo_list {
+  max-width: 142rem;
+  margin: 0 auto;
+  padding: 10rem 2rem 14rem;
+}
+#bo_list #bo_btn_top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 0 0 2rem;
+}
+#bo_list #bo_btn_top:after {
+  display: none;
+}
+#bo_list #bo_list_total {
+  position: static;
+  float: none;
+  font-size: 1.5rem;
+  line-height: 1.4;
+  color: #888;
+}
+#bo_list #bo_list_total span {
+  margin-right: 0.6rem;
+  font-weight: 700;
+  color: #1d1d1f;
+}
+#bo_list .tbl_head01.tbl_wrap {
+  margin: 0;
+  border: 0;
+  border-top: 0.2rem solid #1d1d1f;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
+}
+#bo_list .tbl_wrap thead th {
+  height: 6.4rem;
+  padding: 0 1.2rem;
+  border-bottom: 0.1rem solid #ddd;
+  background: #fff;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+#bo_list .tbl_wrap thead th a {
+  color: inherit;
+}
+#bo_list .tbl_wrap tbody tr,
+#bo_list .tbl_wrap tbody tr:hover {
+  border-left: 0;
+}
+#bo_list .tbl_wrap tbody td {
+  height: auto;
+  padding: 2.4rem 1.2rem;
+  border-top: 0;
+  border-left: 0;
+  border-bottom: 0.1rem solid #e5e5e5;
+  background: #fff;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #888;
+  transition: background-color 0.3s ease;
+}
+#bo_list .tbl_wrap tbody tr:last-child td {
+  border-bottom: 0.1rem solid #e5e5e5;
+}
+#bo_list .tbl_wrap tbody tr:hover td {
+  background: #f3f9fc;
+}
+#bo_list .tbl_wrap .empty_table {
+  padding: 12rem 1rem !important;
+  border-bottom: 0.1rem solid #e5e5e5;
+  font-size: 1.6rem;
+  color: #999 !important;
+}
+
+@media (max-width: 1080px) {
+  div#bo_list {
+    padding: 8rem 2rem 10rem;
+  }
+  #bo_list .tbl_wrap tbody td {
+    padding: 2rem 1rem;
+  }
+}
+@media (max-width: 790px) {
+  div#bo_list {
+    padding: 1rem 2rem 8rem;
+  }
+  #bo_list .tbl_wrap thead th {
+    height: 5.2rem;
+    font-size: 1.4rem;
+  }
+  #bo_list .tbl_wrap tbody td {
+    padding: 1.8rem 0.8rem;
+    font-size: 1.4rem;
+  }
+  #bo_list .tbl_wrap table thead th,
+  #bo_list .tbl_wrap table tbody td {
+    display: table-cell;
+    width: auto !important;
+    max-width: none !important;
+    border-left: 0;
+  }
+  #bo_list .tbl_wrap table .th_num,
+  #bo_list .tbl_wrap table .th_name,
+  #bo_list .tbl_wrap table .th_hit {
+    display: none;
+  }
+  #bo_list .tbl_wrap table .th_date {
+    width: 7.2rem !important;
+    padding: 1.8rem 0.4rem;
+    white-space: nowrap;
+  }
+  #bo_list .tbl_wrap .empty_table {
+    padding: 8rem 1rem !important;
+  }
+}
+@media (max-width: 490px) {
+  #bo_list #bo_btn_top {
+    flex-wrap: wrap;
+    gap: 1.2rem;
+  }
+  #bo_list #bo_list_total {
+    flex: 1 0 100%;
+    font-size: 1.4rem;
+  }
+}

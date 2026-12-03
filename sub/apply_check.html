@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="imagetoolbar" content="no" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>신청 확인 | 탄생의 신비관</title>
+    <link rel="stylesheet" href="../theme/basic/css/default.css" />
+    <link rel="stylesheet" href="../js/font-awesome/css/font-awesome.min.css" />
+
+    <link rel="stylesheet" href="../theme/basic/css/base.css" />
+    <link rel="stylesheet" href="../theme/basic/css/style.css" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="탄생의 신비관" />
+
+    <script src="../js/jquery-1.12.4.min.js"></script>
+
+    <link rel="icon" type="image/png" href="../theme/basic/img/main/fot_logo.png" />
+
+    <script src="../include/load.js"></script>
+    <script src="../theme/basic/js/main.js" defer=""></script>
+    <script src="../js/subnav.js" defer=""></script>
+  </head>
+  <body>
+    <script src="../include/header.js"></script>
+
+    <hr />
+
+    <div id="wrapper">
+      <div class="sVisual visual04">
+        <div>
+          <h1 class="page-start" id="sale-pr">탄생의 신비관</h1>
+          <p class="sVisual_path">교육 신청</p>
+        </div>
+      </div>
+      <nav id="sidebar">
+        <div class="snb touchscroll">
+          <ul>
+            <li><a href="../bbs/apply-write.html" class="rollover">교육 신청</a></li>
+            <li><a href="apply_check.html" class="over">예약 확인</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div id="container_wr">
+        <div id="container" role="main" tabindex="-1">
+          <div id="sub_page" class="apck">
+            <section class="apck01 pad14">
+              <div class="sub_inner">
+                <div class="shead">
+                  <span class="shead_label">Application Check</span>
+                  <h3 class="shead_title">교육 <b>신청 확인</b></h3>
+                </div>
+
+                <fieldset id="fapck" class="application-preview" disabled="">
+                  <div class="apck_form">
+                    <dl>
+                      <dt><label for="ap_name">기관/신청자명</label> <b>*</b></dt>
+                      <dd>
+                        <input
+                          type="text"
+                          name="ap_name"
+                          id="ap_name"
+                          class="apck_input apck_w"
+                          maxlength="20"
+                        />
+                        <p class="apck_help">* 기관은 기관명을, 개인은 신청자명을 기입해주세요.</p>
+                      </dd>
+                    </dl>
+                    <dl>
+                      <dt><label for="ap_hp4">휴대폰번호 뒤 4자리</label> <b>*</b></dt>
+                      <dd>
+                        <input
+                          type="password"
+                          name="ap_hp4"
+                          id="ap_hp4"
+                          class="apck_input apck_w apck_num"
+                          maxlength="4"
+                          inputmode="numeric"
+                        />
+                        <p class="apck_help">
+                          * 신청 시 입력한 휴대폰번호 뒤 4자리를 입력해주세요.
+                        </p>
+                      </dd>
+                    </dl>
+                  </div>
+
+                  <div class="apck_btn_wrap">
+                    <button type="button" class="apck_btn">확인</button>
+                  </div>
+                </fieldset>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <script src="../include/footer.js"></script>
+  </body>
+</html>

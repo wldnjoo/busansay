@@ -1,0 +1,131 @@
+@charset "utf-8";
+#bo_gall h2 {
+  margin: 0;
+  padding: 0;
+  width: 1px;
+  height: 1px;
+  font-size: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+#bo_gall #gall_ul {
+  margin: 10px -10px 0;
+  padding: 0;
+  list-style: none;
+  zoom: 1;
+}
+#bo_gall #gall_ul:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_btn_top {
+  margin: 10px 0;
+}
+#bo_btn_top:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_list_total {
+  float: left;
+  line-height: 34px;
+  font-size: 0.92em;
+  color: #4e546f;
+}
+
+#bo_gall li.empty_list {
+  padding: 85px 0;
+  text-align: center;
+}
+div#bo_gall {
+  max-width: 142rem;
+  margin: 0 auto;
+  padding: 10rem 2rem 14rem;
+}
+#bo_gall #bo_btn_top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 0 0 2rem;
+}
+#bo_gall #bo_btn_top:after {
+  display: none;
+}
+#bo_gall #bo_list_total {
+  position: static;
+  float: none;
+  font-size: 1.5rem;
+  line-height: 1.4;
+  color: #888;
+}
+#bo_gall #bo_list_total span {
+  margin-right: 0.6rem;
+  font-weight: 700;
+  color: #1d1d1f;
+}
+#bo_gall #gall_ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6rem 3rem;
+  margin: 0;
+  padding: 4rem 0 0;
+  border-top: 0.2rem solid #1d1d1f;
+}
+#bo_gall #gall_ul:has(.col-gn-2) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#bo_gall #gall_ul:has(.col-gn-4) {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+#bo_gall #gall_ul:after {
+  display: none;
+}
+#bo_gall #gall_ul .empty_list {
+  grid-column: 1 / -1;
+  padding: 12rem 0 !important;
+  border-bottom: 0.1rem solid #e5e5e5;
+  font-size: 1.6rem;
+  color: #999 !important;
+}
+
+@media (max-width: 1080px) {
+  div#bo_gall {
+    padding: 8rem 2rem 10rem;
+  }
+  #bo_gall #gall_ul,
+  #bo_gall #gall_ul:has(.col-gn-4) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5rem 2.4rem;
+  }
+}
+@media (max-width: 790px) {
+  div#bo_gall {
+    padding: 1rem 2rem 8rem;
+  }
+  #bo_gall #gall_ul {
+    gap: 4rem 1.6rem;
+    padding-top: 3rem;
+  }
+  #bo_gall #gall_ul .empty_list {
+    padding: 8rem 0 !important;
+  }
+}
+@media (max-width: 490px) {
+  #bo_gall #bo_btn_top {
+    flex-wrap: wrap;
+    gap: 1.2rem;
+  }
+  #bo_gall #bo_list_total {
+    flex: 1 0 100%;
+    font-size: 1.4rem;
+  }
+  #bo_gall #gall_ul,
+  #bo_gall #gall_ul:has(.col-gn-2),
+  #bo_gall #gall_ul:has(.col-gn-4) {
+    grid-template-columns: 1fr;
+  }
+}

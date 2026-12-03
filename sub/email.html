@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="imagetoolbar" content="no" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>이메일무단수집거부 | 탄생의 신비관</title>
+    <link rel="stylesheet" href="../theme/basic/css/default.css" />
+    <link rel="stylesheet" href="../js/font-awesome/css/font-awesome.min.css" />
+
+    <link rel="stylesheet" href="../theme/basic/css/base.css" />
+    <link rel="stylesheet" href="../theme/basic/css/style.css" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="탄생의 신비관" />
+
+    <script src="../js/jquery-1.12.4.min.js"></script>
+
+    <meta http-equiv="Content-Security-Policy" content="form-action 'none'" />
+    <link rel="icon" type="image/png" href="../theme/basic/img/main/fot_logo.png" />
+
+    <script src="../include/load.js"></script>
+    <script src="../theme/basic/js/main.js" defer=""></script>
+    <script src="../js/subnav.js" defer=""></script>
+  </head>
+  <body>
+    <script src="../include/header.js"></script>
+
+    <hr />
+
+    <div id="wrapper">
+      <div class="sVisual visual01">
+        <div>
+          <h1 class="page-start" id="sale-pr">탄생의 신비관</h1>
+          <p class="sVisual_path">탄생의 신비관 &gt; 이메일무단수집거부</p>
+        </div>
+      </div>
+
+      <nav id="sidebar">
+        <div class="snb touchscroll snb03">
+          <ul>
+            <li><a href="provision.html" class="rollover">이용약관</a></li>
+            <li><a href="privacy.html" class="rollover">개인정보처리방침</a></li>
+            <li><a href="email.html" class="over">이메일무단수집거부</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div id="container_wr">
+        <div id="container" role="main" tabindex="-1">
+          <div id="sub_page" class="privacy email">
+            <section class="pri01 pad14">
+              <div class="sub_inner">
+                <div class="shead">
+                  <span class="shead_label reveal">Email Policy</span>
+                  <h3 class="shead_title reveal">이메일<br /><b>무단수집거부</b></h3>
+                </div>
+
+                <p class="pri_intro reveal">
+                  탄생의신비관청소년성문화센터 웹사이트는 이메일 주소 수집을 거부합니다.
+                </p>
+
+                <div class="pri_body">
+                  <div class="pri_item">
+                    <div class="pri_cont">
+                      <p>
+                        본 홈페이지에 게시된 이메일 주소가 전자우편 수집 프로그램이나 그밖의 기술적
+                        장치를 이용하여 무단으로 수집되는 것을 거부하며, 이를 위반 시 정보통신망법에
+                        의해 형사처벌됨을 유념하시기 바랍니다.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <script>
+            (function () {
+              var items = document.querySelectorAll(".email .reveal");
+              if (!items.length) return;
+
+              var reduce =
+                window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+              if (reduce || !("IntersectionObserver" in window)) {
+                Array.prototype.forEach.call(items, function (el) {
+                  el.classList.add("is-show");
+                });
+                return;
+              }
+
+              var observer = new IntersectionObserver(
+                function (entries) {
+                  entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                      entry.target.classList.add("is-show");
+                      observer.unobserve(entry.target);
+                    }
+                  });
+                },
+                { threshold: 0.15 },
+              );
+
+              Array.prototype.forEach.call(items, function (el) {
+                observer.observe(el);
+              });
+            })();
+          </script>
+        </div>
+      </div>
+    </div>
+
+    <hr />
+
+    <script src="../include/footer.js"></script>
+  </body>
+</html>

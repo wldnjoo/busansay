@@ -1,0 +1,23 @@
+@charset "utf-8";
+#bo_list_total {
+  margin: 10px;
+  text-align: center;
+  padding: 10px;
+  background: #e3e7ec;
+  color: #8b8b8b;
+  border-radius: 3px;
+}
+
+#bo_gall li.empty_list {
+  padding: 30px 0;
+  text-align: center;
+}
+#bo_gall h2 {
+  margin: 0;
+  padding: 0;
+  width: 0;
+  height: 0;
+  font-size: 0;
+  line-height: 0;
+  overflow: hidden;
+}

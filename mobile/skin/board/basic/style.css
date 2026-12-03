@@ -1,0 +1,20 @@
+@charset "utf-8";
+#bo_list th:nth-of-type(2) {
+  width: 100px;
+}
+#bo_list td:nth-of-type(2) {
+  text-align: center;
+}
+#bo_list {
+}
+#bo_list li {
+  background: #fff;
+}
+#bo_list_total {
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+  background: #e3e7ec;
+  color: #8b8b8b;
+  border-radius: 3px;
+}

@@ -1,0 +1,628 @@
+@charset "utf-8";
+#bo_list {
+  position: relative;
+  margin-bottom: 20px;
+}
+#bo_list:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_list tbody tr {
+  border-left: 2px solid transparent;
+}
+#bo_list tbody tr:hover {
+  border-left: 2px solid #253dbe;
+}
+
+#bo_btn_top {
+  margin: 10px 0;
+}
+#bo_btn_top:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_list_total {
+  float: left;
+  line-height: 34px;
+  font-size: 0.92em;
+  color: #4e546f;
+}
+
+.btn_bo_user {
+  float: right;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.btn_bo_user li {
+  float: left;
+  width: 40px;
+  text-align: center;
+  margin-left: 5px;
+  background: #fff;
+}
+.btn_bo_user > li {
+  position: relative;
+}
+
+#autosave_wrapper {
+  position: relative;
+}
+#bo_w .write_div {
+  margin: 10px 0;
+  position: relative;
+}
+#bo_w .write_div:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_w .bo_w_info:after {
+  display: block;
+  visibility: hidden;
+  clear: both;
+  content: "";
+}
+#bo_w .bo_w_info .frm_input {
+  float: left;
+  margin-bottom: 1%;
+}
+#bo_w .bo_w_tit {
+  position: relative;
+}
+#bo_w .bo_w_tit .frm_input {
+  padding-right: 120px;
+}
+#bo_w .bo_w_link label {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  border-radius: 3px 0 0 3px;
+  height: 38px;
+  line-height: 38px;
+  width: 40px;
+  font-size: 1.2em;
+  text-align: center;
+  color: #b2b2b2;
+}
+#bo_w .bo_w_link .frm_input {
+  padding-left: 50px;
+}
+#bo_w .bo_w_flie .lb_icon {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  border-radius: 3px 0 0 3px;
+  height: 38px;
+  line-height: 38px;
+  width: 40px;
+  font-size: 1.2em;
+  text-align: center;
+  color: #b2b2b2;
+}
+#bo_w .bo_w_flie .frm_file {
+  padding-left: 50px;
+  margin-top: 3px;
+}
+#bo_w .bo_w_flie .file_wr {
+  position: relative;
+  border: 1px solid #ccc;
+  background: #fff;
+  color: #000;
+  vertical-align: middle;
+  border-radius: 3px;
+  padding: 5px;
+  height: 40px;
+  margin: 0;
+}
+#bo_w .bo_w_flie .frm_input {
+  margin: 10px 0 0;
+}
+#bo_w .btn_submit {
+  padding: 0 20px;
+  font-size: 1.167em;
+}
+#bo_w .btn_cancel {
+  border-radius: 3px;
+  font-size: 1.167em;
+}
+div#bo_list,
+section#bo_w {
+  max-width: 142rem;
+  margin: 0 auto;
+  padding: 10rem 2rem 14rem;
+}
+#bo_list #bo_btn_top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 0 0 2rem;
+}
+#bo_list #bo_btn_top:after {
+  display: none;
+}
+#bo_list #bo_list_total {
+  position: static;
+  float: none;
+  font-size: 1.5rem;
+  line-height: 1.4;
+  color: #888;
+}
+#bo_list #bo_list_total span {
+  margin-right: 0.6rem;
+  font-weight: 700;
+  color: #1d1d1f;
+}
+#bo_list #bo_btn_top .btn_bo_user {
+  display: flex;
+  gap: 0.8rem;
+  float: none;
+}
+#bo_list #bo_btn_top .btn_bo_user li {
+  float: none;
+  width: auto;
+  margin: 0;
+  background: none;
+}
+#bo_list #bo_btn_top .btn_bo_user a,
+#bo_list #bo_btn_top .btn_bo_user button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 8.8rem;
+  height: 4.4rem;
+  padding: 0 2rem;
+  border: 0.1rem solid #ddd;
+  border-radius: 10rem;
+  background: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1d1d1f;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+#bo_list #bo_btn_top .btn_bo_user a:hover,
+#bo_list #bo_btn_top .btn_bo_user button:hover {
+  border-color: var(--main-color);
+  background: #fff;
+  color: var(--main-color);
+}
+#bo_list #bo_btn_top .btn_bo_user a[title="글쓰기"] {
+  border-color: var(--main-color);
+  background: var(--main-color);
+  color: #fff;
+}
+#bo_list #bo_btn_top .btn_bo_user a[title="글쓰기"]:hover {
+  border-color: #0088c7;
+  background: #0088c7;
+  color: #fff;
+}
+#bo_list .tbl_head01.tbl_wrap {
+  margin: 0;
+  border: 0;
+  border-top: 0.2rem solid #1d1d1f;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
+}
+#bo_list .tbl_wrap thead th {
+  height: 6.4rem;
+  padding: 0 1.2rem;
+  border-bottom: 0.1rem solid #ddd;
+  background: #fff;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+#bo_list .tbl_wrap thead th a {
+  color: inherit;
+}
+#bo_list .tbl_wrap tbody tr,
+#bo_list .tbl_wrap tbody tr:hover {
+  border-left: 0;
+}
+#bo_list .tbl_wrap tbody td {
+  height: auto;
+  padding: 2.4rem 1.2rem;
+  border-top: 0;
+  border-left: 0;
+  border-bottom: 0.1rem solid #e5e5e5;
+  background: #fff;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #888;
+  transition: background-color 0.3s ease;
+}
+#bo_list .tbl_wrap tbody tr:last-child td {
+  border-bottom: 0.1rem solid #e5e5e5;
+}
+#bo_list .tbl_wrap tbody tr:hover td {
+  background: #f3f9fc;
+}
+#bo_list .tbl_wrap .empty_table {
+  padding: 12rem 1rem !important;
+  border-bottom: 0.1rem solid #e5e5e5;
+  font-size: 1.6rem;
+  color: #999 !important;
+}
+#bo_w {
+  padding-top: 4rem;
+}
+#bo_w .bo_w_title {
+  margin: 0 0 3.2rem;
+  font-size: 3.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+  color: #1d1d1f;
+}
+#bo_w .write_div {
+  margin: 0 0 1.4rem;
+}
+#bo_w .frm_input {
+  height: 5.2rem;
+  padding: 0 1.6rem;
+  border: 0.1rem solid #ddd;
+  border-radius: 1rem;
+  box-shadow: none;
+  font-size: 1.5rem;
+  color: #1d1d1f;
+  transition: border-color 0.3s ease;
+}
+#bo_w .frm_input:focus {
+  border-color: var(--main-color);
+  outline: none;
+}
+#bo_w .bo_w_info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+#bo_w .bo_w_info .frm_input {
+  float: none;
+  width: 100%;
+  margin: 0;
+}
+#bo_w .bo_w_tit {
+  display: flex;
+  gap: 1.2rem;
+}
+#bo_w .bo_w_tit #autosave_wrapper {
+  flex: 1;
+  min-width: 0;
+}
+#bo_w .bo_w_tit .frm_input {
+  padding-right: 1.6rem;
+}
+#bo_w .bo_w_tit #wr_subject {
+  width: 100%;
+}
+#bo_w .bo_w_tit #autosave_wrapper:has(#btn_autosave) #wr_subject {
+  padding-right: 13rem;
+}
+#bo_w .bo_w_tit #wr_password {
+  flex: 0 0 24rem;
+  width: 24rem;
+}
+#bo_w #autosave_wrapper {
+  margin: 0;
+}
+#bo_w .bo_w_link label,
+#bo_w .bo_w_flie .lb_icon {
+  height: 5rem;
+  line-height: 5rem;
+  color: var(--main-color);
+}
+#bo_w .bo_w_flie .file_wr {
+  height: 5.2rem;
+  padding: 0.8rem;
+  border-color: #ddd;
+  border-radius: 1rem;
+}
+#bo_w .bo_w_flie .frm_input {
+  margin: 0.8rem 0 0;
+}
+#bo_w .btn_confirm {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 4rem;
+}
+#bo_w .btn_confirm .btn_cancel,
+#bo_w .btn_confirm .btn_submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 14rem;
+  height: 5.6rem;
+  padding: 0 3rem;
+  border-radius: 10rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease;
+}
+#bo_w .btn_confirm .btn_cancel {
+  border: 0.1rem solid #ddd;
+  background: #fff;
+  color: #666;
+}
+#bo_w .btn_confirm .btn_cancel:hover {
+  border-color: #1d1d1f;
+  color: #1d1d1f;
+}
+#bo_w .btn_confirm .btn_submit {
+  border: 0.1rem solid var(--main-color);
+  background: var(--main-color);
+  color: #fff;
+}
+#bo_w .btn_confirm .btn_submit:hover {
+  border-color: #0088c7;
+  background: #0088c7;
+}
+#bo_w .ad_guide {
+  margin-bottom: 6rem;
+}
+#bo_w .ad_intro {
+  padding: 3.2rem 3.6rem;
+  border-radius: 1.6rem;
+  background: #f3f9fc;
+  font-size: 1.7rem;
+  line-height: 1.8;
+  color: #333;
+  word-break: keep-all;
+}
+#bo_w .ad_rule_head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 4.8rem;
+  padding-bottom: 1.6rem;
+  border-bottom: 0.2rem solid #1d1d1f;
+}
+#bo_w .ad_rule_head h3 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1d1d1f;
+}
+#bo_w .ad_chk {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+#bo_w .ad_chk input {
+  flex: 0 0 auto;
+  width: 2rem;
+  height: 2rem;
+  margin: 0;
+  accent-color: var(--main-color);
+  cursor: pointer;
+}
+#bo_w .ad_chk label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1d1d1f;
+  cursor: pointer;
+  word-break: keep-all;
+}
+#bo_w .ad_chk_all label {
+  font-size: 1.6rem;
+}
+#bo_w .ad_chk_all label b {
+  color: #e53935;
+}
+#bo_w .ad_chk label em {
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--main-color);
+}
+#bo_w .ad_rule li {
+  padding: 2.8rem 0;
+  border-bottom: 0.1rem solid #e5e5e5;
+}
+#bo_w .ad_rule li p {
+  margin-top: 1rem;
+  padding-left: 3rem;
+  font-size: 1.6rem;
+  line-height: 1.7;
+  color: #555;
+  word-break: keep-all;
+}
+#bo_w .ad_rule li strong {
+  color: #e53935;
+}
+#bo_w .ad_btn_wrap {
+  margin-top: 4rem;
+  text-align: center;
+}
+#bo_w .ad_btn {
+  min-width: 26rem;
+  height: 6rem;
+  padding: 0 4rem;
+  border: 0;
+  border-radius: 10rem;
+  background: var(--main-color);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+#bo_w .ad_btn:hover {
+  background: #0088c7;
+}
+#bo_w .ad_form {
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+#bo_w .ad_form.is-open {
+  height: auto;
+  overflow: visible;
+  visibility: visible;
+  animation: adFade 0.5s ease both;
+}
+@keyframes adFade {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 1080px) {
+  div#bo_list,
+  section#bo_w {
+    padding: 8rem 2rem 10rem;
+  }
+  #bo_list .tbl_wrap tbody td {
+    padding: 2rem 1rem;
+  }
+}
+@media (max-width: 790px) {
+  div#bo_list,
+  section#bo_w {
+    padding: 1rem 2rem 8rem;
+  }
+  #bo_list #bo_btn_top .btn_bo_user a,
+  #bo_list #bo_btn_top .btn_bo_user button {
+    min-width: 7.2rem;
+    height: 3.8rem;
+    padding: 0 1.4rem;
+    font-size: 1.4rem;
+  }
+  #bo_list .tbl_wrap thead th {
+    height: 5.2rem;
+    font-size: 1.4rem;
+  }
+  #bo_list .tbl_wrap tbody td {
+    padding: 1.8rem 0.8rem;
+    font-size: 1.4rem;
+  }
+  #bo_list .tbl_wrap table thead th,
+  #bo_list .tbl_wrap table tbody td {
+    display: table-cell;
+    width: auto !important;
+    max-width: none !important;
+    border-left: 0;
+  }
+  #bo_list .tbl_wrap table .th_num,
+  #bo_list .tbl_wrap table .th_name,
+  #bo_list .tbl_wrap table .th_hit {
+    display: none;
+  }
+  #bo_list .tbl_wrap table .th_date {
+    width: 7.2rem !important;
+    padding: 1.8rem 0.4rem;
+    white-space: nowrap;
+  }
+  #bo_list .tbl_wrap .empty_table {
+    padding: 8rem 1rem !important;
+  }
+  #bo_w .bo_w_info {
+    grid-template-columns: 1fr;
+  }
+  #bo_w .bo_w_tit {
+    flex-direction: column;
+  }
+  #bo_w .bo_w_tit #wr_password {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+  #bo_w .btn_confirm .btn_cancel,
+  #bo_w .btn_confirm .btn_submit {
+    flex: 1;
+    min-width: 0;
+    height: 5.2rem;
+  }
+  #bo_w .bo_w_title {
+    margin-bottom: 2.4rem;
+    font-size: 2.4rem;
+  }
+  #bo_w .ad_guide {
+    margin-bottom: 4rem;
+  }
+  #bo_w .ad_intro {
+    padding: 2.4rem;
+    font-size: 1.5rem;
+  }
+  #bo_w .ad_intro br {
+    display: none;
+  }
+  #bo_w .ad_rule_head h3 {
+    font-size: 1.9rem;
+  }
+  #bo_w .ad_chk label {
+    align-items: flex-start;
+    font-size: 1.6rem;
+  }
+  #bo_w .ad_rule li {
+    padding: 2.4rem 0;
+  }
+  #bo_w .ad_rule li p {
+    font-size: 1.5rem;
+  }
+  #bo_w .ad_btn {
+    width: 100%;
+    min-width: 0;
+    height: 5.4rem;
+    font-size: 1.7rem;
+  }
+}
+@media (max-width: 490px) {
+  #bo_w .ad_rule li p {
+    padding-left: 0;
+  }
+  #bo_list #bo_btn_top {
+    flex-wrap: wrap;
+    gap: 1.2rem;
+  }
+  #bo_list #bo_list_total {
+    flex: 1 0 100%;
+    font-size: 1.4rem;
+  }
+  #bo_list #bo_btn_top .btn_bo_user {
+    width: 100%;
+    gap: 0.6rem;
+  }
+  #bo_list #bo_btn_top .btn_bo_user > li {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  #bo_list #bo_btn_top .btn_bo_user > li > a,
+  #bo_list #bo_btn_top .btn_bo_user > li > button {
+    width: 100%;
+    min-width: 0;
+    height: 4rem;
+    padding: 0 0.8rem;
+    font-size: 1.3rem;
+    white-space: nowrap;
+  }
+  #bo_w .bo_w_title {
+    font-size: 2rem;
+  }
+  #bo_w .bo_w_tit #autosave_wrapper:has(#btn_autosave) #wr_subject {
+    padding-right: 11rem;
+  }
+}
